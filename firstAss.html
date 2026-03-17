@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <link rel="stylesheet" href="firstAss.css">
+</head>
+
+<body>
+    <blockquote class="quote">
+     Anyone can fill a sentence with profanity,  but it takes <br>
+      a stronger mind to express thoughts without it. <br>
+       Clean speech shows that you have control over your
+        <br> emotions and your words. It reflects maturity, 
+        <br> intelligence, and a level of respect that people 
+        <br> naturally admire, even if they never say it out loud.
+        <span class="author">- Anonymous</span>
+     </blockquote> <br>
+    <input id="input1"  type="text">
+
+    <button onclick="collectInputValue()"> click </button>
+
+    <div id="output"></div> 
+
+
+</body>
+
+</html>
+<script>
+
+    let myInput = document.getElementById('input1');
+    let outputDiv = document.getElementById('output');
+    console.log(myInput, outputDiv);
+
+    // myInput.value = 'sghjxksjkdmn'
+
+
+
+    function collectInputValue(params) {
+        let val = myInput.value;
+        let cleaned = val
+            .replaceAll('fool', '****')
+            .replaceAll('idiot', '*****')
+            .replaceAll('stupid', '******')
+            .replaceAll('nigga', '*****');
+        outputDiv.textContent = cleaned;
+        console.log('output:', outputDiv);
+    }
+
+      
+    
+
+
+
+
+
+
+</script>

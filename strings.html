@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+</html>
+
+<script>
+let string1 = 'i'
+let string2 = 'love'
+let string3 = 'java'
+let string4 = 'script'
+let string5 = '.'
+
+console.log(string1 + ' '+ string2 +' '+ string3 + string4 + string5)
+
+// the sum of 4 and 20 is 24
+let phrase1 = 'the sum of'
+let a = 4
+let c= 'and'
+let b = 20
+let phrase2 = 'is'
+
+
+let sentence4 = `${phrase1} ${a} ${c} ${b} ${phrase2} ${(a+b)}`
+console.log(sentence4)
+
+//string methods
+
+//time is good
+let mySentence = 'God is good, all the time'
+let subString1 = mySentence.substr(21,4)
+let subString2 = mySentence.substr(4,2)
+let subString3 = mySentence.substr(7,4)
+
+let theSentence = `${subString1} ${subString2} ${subString3}`
+console.log(theSentence)
+
+//split - type casting
+let sentenceArr = mySentence.split(' , ')
+console.log(sentenceArr)
+
+//trim. It removes the wide Space. from the front and the back 
+let newVar = mySentence.trim()
+console.log(newVar)
+
+//includes (true/false)
+let string6 = '30 Days Of JavaScript'
+console.log(string6.includes('Java'))
+
+// //replace replaceAll
+// let newVal = string6.replaceAll('JavaScript', 'Python')
+// console.log(newVal);
+
+
+//classwork
+let ourString = 'I love to  eat jollof rice' //I love to eat jollof rice
+
+let newFood = ourString.replaceAll('  ', ' ')
+console.log(newFood);
+
+
+//indexOf LastIndexOf
+let theString = '30 Days Of JavaScript'
+console.log(theString.indexOf('Days'));
+console.log(theString.lastIndexOf('Days'));
+
+
+//concat
+let firstString = 'I'
+let secondString = 'love'
+let thirdString = 'Js'
+
+firstString.concat('',secondString, '', thirdString)
+
+
+
+
+
+
+
+</script>

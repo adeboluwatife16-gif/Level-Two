@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Checker</title>
+    <link rel="stylesheet" href="grade.css">
+</head>
+<body>
+
+    <div class="card">
+        <div class="header">
+            <span class="seal">🎓</span>
+            <h1>Grade Checker</h1>
+            <p>Enter your score to see your grade</p>
+        </div>
+
+        <hr class="divider">
+
+        <label for="scoreInput">Student Score</label>
+        <input type="number" id="scoreInput" placeholder="e.g. 85" min="0" max="100">
+        <button onclick="checkGrade()">Check Grade</button>
+
+        <div class="result-box" id="resultBox">
+            <div class="grade-letter" id="gradeLetter"></div>
+            <div class="grade-label" id="gradeLabel"></div>
+        </div>
+    </div>
+
+    <script>
+        function checkGrade() {
+            let score = Number(document.getElementById("scoreInput").value);
+
+            if (score < 0 || score > 100) {
+                alert("Please enter a valid score between 0 and 100.");
+            } else if (score >= 80) {
+                document.getElementById("gradeLetter").textContent = "A";
+                document.getElementById("gradeLabel").textContent = "'You sabi book";
+                document.getElementById("resultBox").className = "result-box show grade-a";
+            } else if (score >= 70) {
+                document.getElementById("gradeLetter").textContent = "B";
+                document.getElementById("gradeLabel").textContent = "You dey try";
+                document.getElementById("resultBox").className = "result-box show grade-b";
+            } else if (score >= 60) {
+                document.getElementById("gradeLetter").textContent = "C";
+                document.getElementById("gradeLabel").textContent = "I pity you";
+                document.getElementById("resultBox").className = "result-box show grade-c";
+            } else if (score >= 50) {
+                document.getElementById("gradeLetter").textContent = "D";
+                document.getElementById("gradeLabel").textContent = "Olodo";
+                document.getElementById("resultBox").className = "result-box show grade-d";
+            } else {
+                document.getElementById("gradeLetter").textContent = "F";
+                document.getElementById("gradeLabel").textContent = "Just drop out abeg";
+                document.getElementById("resultBox").className = "result-box show grade-f";
+            }
+        }
+    </script>
+
+</body>
+</html>
